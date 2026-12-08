@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0803">
+  <title>Cave Ostara — Affineur</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:wdth,wght@62.5..100,100..900&family=Montserrat:wght@400..700&family=Inter:wght@400..600&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="pages" aria-label="Cave Ostara">
+    <section class="sec sec--ageing" aria-label="The ageing">
+      <div class="frame frame--ageing" data-height="885">
+        <div class="floor" aria-hidden="true"></div>
+        <h1 class="headline headline--ageing" aria-label="Aged in dark and quiet">
+          <span class="line" data-text="AGED IN DARK" aria-hidden="true"></span>
+          <span class="line" data-text="&amp; QUIET." aria-hidden="true"></span>
+        </h1>
+        <canvas class="keyed" id="key1" aria-hidden="true"></canvas>
+        <p class="section-label section-label--ageing fade">SECTION 01 — THE AGEING</p>
+        <a class="cta-enter fade fade--late pin-right-bottom" href="#" data-go="1">
+          ENTER THE CELLAR
+          <svg viewBox="0 0 9 15" fill="none" aria-hidden="true"><path d="m1.5 1.5 6 6-6 6" stroke="currentColor" stroke-width="1.6"/></svg>
+        </a>
+        <button class="chat-button fade fade--late pin-right-bottom" type="button" aria-label="Chat">
+          <svg viewBox="0 0 27 24" fill="none" aria-hidden="true">
+            <path d="M3 3.5h21v14H12l-5.8 4v-4H3v-14Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            <circle cx="9" cy="10.5" r="1" fill="currentColor"/><circle cx="13.5" cy="10.5" r="1" fill="currentColor"/><circle cx="18" cy="10.5" r="1" fill="currentColor"/>
+          </svg>
+        </button>
+        <nav class="nav" aria-label="Main">
+          <a class="logo pin-left-top" href="#" data-go="0" aria-label="Cave Ostara home">CO</a>
+          <span class="nav-divider pin-left-top" aria-hidden="true"></span>
+          <span class="brand pin-left-top">CAVE OSTARA | AFFINEUR</span>
+          <div class="nav-links pin-right-top">
+            <a href="#" data-go="0">CAVES</a><a href="#" data-go="1">AGEING</a><a href="#" data-go="2">ABOUT</a>
+          </div>
+          <a class="nav-reserve pin-right-top" href="#" data-go="2">RESERVE</a>
+          <button class="burger pin-right-top" type="button" aria-label="Menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+          <div class="menu-panel" hidden>
+            <a href="#" data-go="0">The caves</a><a href="#" data-go="1">The ageing</a><a href="#" data-go="2">The board</a>
+          </div>
+        </nav>
+      </div>
+    </section>
+
+    <section class="sec sec--separation" aria-label="The separation">
+      <div class="frame frame--separation" data-height="848">
+        <h2 class="headline headline--separation" aria-label="Cracked open at its peak">
+          <span class="line" data-text="CRACKED OPEN" aria-hidden="true"></span>
+          <span class="line" data-text="AT ITS PEAK" aria-hidden="true"></span>
+        </h2>
+        <div class="floor-shadow" aria-hidden="true"></div>
+        <canvas class="keyed" id="key2" aria-hidden="true"></canvas>
+        <a class="logo logo--separation pin-left-top" href="#" data-go="0" aria-label="Cave Ostara home">CO</a>
+        <p class="section-label section-label--separation pin-left-x">SECTION 02 — THE SEPARATION</p>
+        <div class="dots dots--separation" aria-hidden="true">
+          <span class="dot is-active"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec--board" aria-label="The board">
+      <div class="frame frame--board" data-height="813">
+        <video class="video-board" id="v3" preload="auto" muted playsinline crossorigin="anonymous" poster="" aria-hidden="true"></video>
+        <nav class="nav nav--board" aria-label="Main">
+          <span class="monogram pin-top">CO</span>
+          <div class="nav-links pin-right-top">
+            <a href="#" data-go="0">CAVES</a><a href="#" data-go="1">AGEING</a><a href="#" data-go="2">ABOUT</a>
+          </div>
+          <a class="nav-reserve pin-right-top" href="#" data-go="2">RESERVE</a>
+          <button class="burger pin-right-top" type="button" aria-label="Menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+          <div class="menu-panel" hidden>
+            <a href="#" data-go="0">The caves</a><a href="#" data-go="1">The ageing</a><a href="#" data-go="2">The board</a>
+          </div>
+        </nav>
+        <div class="copy-block">
+          <p class="section-label section-label--board pin-left-x">SECTION 03 — THE BOARD</p>
+          <h2 class="board-title pin-left-x">THE BOARD.</h2>
+          <p class="board-copy pin-left-x">Three ages, wild honeycomb<br>and a slow pour of honey.</p>
+          <a class="read-more pin-left-x" href="#" data-go="0">READ MORE</a>
+        </div>
+        <div class="dots dots--board" aria-hidden="true">
+          <span class="dot"></span><span class="dot"></span><span class="dot is-active"></span>
+        </div>
+        <h2 class="tagline pin-bottom">TASTE WHAT TIME CREATES</h2>
+      </div>
+    </section>
+  </main>
+
+  <video id="v1a" class="visually-hidden" preload="auto" muted playsinline crossorigin="anonymous"></video>
+  <video id="v1b" class="visually-hidden" preload="auto" muted playsinline crossorigin="anonymous"></video>
+  <video id="v2" class="visually-hidden" preload="auto" muted playsinline crossorigin="anonymous"></video>
+
+  <div class="contact-dialog" id="contactDialog" role="dialog" aria-modal="true" aria-labelledby="contactTitle" hidden>
+    <div class="contact-card">
+      <button class="dialog-close" type="button" aria-label="Close">×</button>
+      <h2 id="contactTitle">A seat at the table</h2>
+      <p>For a private tasting or a question for the affineur, write to the cellar.</p>
+      <a href="mailto:hello@caveostara.com?subject=A%20visit%20to%20Cave%20Ostara">Contact the cellar</a>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
